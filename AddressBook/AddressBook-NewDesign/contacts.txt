@@ -1,0 +1,81 @@
+                            ADDRESS BOOK PROJECT DOCUMENTATION
+
+Project Title:
+
+                        A D D R E S S B O O K  P R O J E C T  I N  C
+
+
+Name: SHAIK SHAMEER
+ID: 25021_121.
+Date: 17-10-2025.
+
+
+Description:
+
+ -->> This project is a simple Address Book System made using the C language.
+ -->> It helps to store, search, edit, delete, and display contact details like name, phone number, and email.
+ -->> All contact details are saved in a file so that data is not lost when we close the program.
+
+
+Important Functions and Features:
+-----------------------------------------------------------------
+Function	             Purpose
+-----------------------------------------------------------------
+createContact()	-->    Adds new contact after validation.
+listContacts()	-->    Shows all contacts and sorts them.
+searchContact()	-->    Finds a contact by name, phone, or email.
+editContact()	-->    Updates selected contact details.
+deleteContact()	-->    Removes contact from list.
+saveAndExit()	-->    Saves all contacts to file.
+loadContactsFromFile()-->Loads contacts from file at start.
+
+
+Validation Functions:
+----------------------------------------------------------------------------------------------------------
+
+*  validate_name()  ==> Checks that the name has only alphabets and spaces.
+*  validate_phone() ==> Ensures the phone number has 10 digits and is not repeated.
+*  validate_email() ==> Checks email format, only lowercase, and no duplicates and it include '@' and '.'.
+
+
+File Handling:
+
+*  Contacts are stored in a CSV file (like contacts.csv).
+*  after any changes (edit,del,add),it writes back to 'contacts.txt' file to save changes.
+
+
+Each line stores:
+
+ -->> Name,Phone,Email.
+ -->> The file is updated whenever a contact is added, edited, or deleted.
+
+
+Program Flow:
+--------------------------------------------------------------
+       Start → Load contacts → Show menu
+      → (Add / List / Search / Edit / Delete)
+      → Save → Exit
+
+ 
+Example Output:
+
+           S.No   Name         Phone        Email
+           ---------------------------------------------------
+           1      vamsi      9963365301    vkrishna@gmail.com
+           2      shameer    9875463727   shameer1@gmail.com
+           3      tharu      8526451019    tharun@gmail.com
+           4      arun       1234567891    arun@gmail.com
+           5      vinay      0987654321    vinay1@example.com
+           6      vishnu     9848411701    vishnu4@gmail.com
+
+ Tools Used:
+
+      *   Language: C
+      *   Compiler: GCC
+      *   File Type: CSV
+      *   IDE   : VS Code
+
+Conclusion:
+-------------------------------------------------------------------------------------------------
+ --<>  The Address Book project helps in learning C structures, file handling, and validation.
+ --<>  It is simple, user-friendly, and keeps contact data safe even after closing the program.
